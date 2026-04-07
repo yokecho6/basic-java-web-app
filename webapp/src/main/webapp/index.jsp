@@ -1,6 +1,6 @@
 <h1>Welcome to the coolest Tomcat webapp ever !</h1>
 
-<h2>This webapp created by me</h2>
+<h2>This webapp now demonstrate full CI/CD</h2>
 
  <ul>
   <li>Learn JavaScript</li>
